@@ -106,15 +106,15 @@
   <img src="https://github-readme-stats-jade-two-39.vercel.app/api/top-langs/?username=fc24002-student&theme=midnight-purple&layout=donut&count_private=true" style="height: 285px; margin: 5px;" />
 </div>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=fc24002-student&bg_color=000000&color=8855ff&line=8855ff&point=b366ff&area=true&hide_border=true" alt="GitHub Activity Graph Vivid Purple" />
-</p>
+
 
 ---
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/czl9707/gh-space-shooter/main/example.gif" alt="Space shooter contribution graph" />
 </p>
+
+[![fc24002-student's GitHub activity graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=fc24002-student&theme=github-compact&line=5a198f&area_color=875dea&point=a41dbf&area=true&hide_border=true&custom_title=Jose+Flores)](https://github.com/ashutosh00710/github-readme-activity-graph)
 
 ---
 
