@@ -60,9 +60,8 @@
 <hr />
 
 ### 🎯 Mis Objetivos Universitarios y Profesionales
-
 <img width="400" height="400" alt="Image" src="https://github.com/user-attachments/assets/bfa0807c-e32c-4e20-89cf-e84b25b58fcd" align="left" width="250" style="margin-right: 40px; margin-bottom: 20px;">
-<ul style="list-style: none; padding-left: 0;"> <br><br>
+<ul style="list-style: none; padding-left: 0;">
 &nbsp;&nbsp;&nbsp;&nbsp;✅ Dominar Git y GitHub<br>
 &nbsp;&nbsp;&nbsp;&nbsp;✅ Aprender nuevos lenguajes de programación<br>
 &nbsp;&nbsp;&nbsp;&nbsp;✅ Aprender diferentes modelos de bases de datos<br>
@@ -80,9 +79,9 @@
 
 <p align="center">
   
-  <h3 align="center"> <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="30" height="30" style="margin-right: 10px;">Mis Estadísticas y Conectividad </h3>
+  <h2 align="center"> <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="30" height="30" style="margin-right: 10px;">Mis Estadísticas y Conectividad </h2>
 </p>
-<br>
+
 
 <!-- ==================== LENGUAJES DE PROGRAMACIÓN ==================== -->
 <h3 align="center">💻 Lenguajes de Programación</h3>
@@ -96,7 +95,6 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" height="48" alt="HTML5" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" height="48" alt="CSS3" />
 </p>
-
 <br>
 
 <!-- ==================== BASES DE DATOS ==================== -->
@@ -112,7 +110,6 @@
   <img src="https://cdn.simpleicons.org/xampp/F37623" height="48" alt="XAMPP" />
   <img src="https://github.com/pgadmin-org/pgadmin4/raw/refs/heads/master/runtime/assets/welcome_logo.svg" height="48" alt="pgAdmin" />
 </p>
-
 <br>
 
 <!-- ==================== NOSQL ==================== -->
@@ -121,7 +118,6 @@
 <p align="center">
   <img src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/couchdb.png" height="48" alt="CouchDB" />
 </p>
-
 <br>
 
 <!-- ==================== IDEs ==================== -->
@@ -133,7 +129,6 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/zed/zed-original.svg" height="48" alt="Zed" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/intellij/intellij-original.svg" height="48" alt="IntelliJ IDEA" />
 </p>
-
 <br>
 
 <!-- ==================== TECNOLOGÍAS Y HERRAMIENTAS ==================== -->
