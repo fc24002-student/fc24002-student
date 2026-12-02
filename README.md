@@ -48,10 +48,11 @@
   <h3>🛠️ Tecnologías y herramientas</h3>
   <p><b>Aprendiendo:</b></p>
   <ul>
-    <li><b>Lenguajes:</b> Python, C++, Java, Rust </li>
-    <li><b>Herramientas:</b> Git, GitHub, ApacheNetbeans, VS Code, Zed, IntelliJ IDEA </li>
-    <li><b>Sistemas Operativos:</b> Linux Ubuntu, Mint XFCE, Windows</li>
-    <li><b>Bases de datos:</b> MySQL, Xampp, MariaDB, Oracle, Supabase, dbeaver-ce </li>
+    <li><b>Lenguajes:</b> Python, C++, Java, Rust, JavaScript </li>
+    <li><b>Herramientas:</b> Git, GitHub, ApacheNetbeans, VS Code, Zed, IntelliJ IDEA, Docker, PrimeFaces </li>
+    <li><b>Sistemas Operativos:</b> Linux Ubuntu, Mint XFCE, Debian 13 Trixie, Windows</li>
+    <li><b>Bases de datos:</b> MySQL, MariaDB, Oracle, PostgreSQL, NoSQL </li>
+    <li><b>Gestores de Bases de datos:</b> Xampp, Supabase, dbeaver-ce, PGAdmin, Couchdb </li>
   </ul>
 </div>
 
@@ -80,18 +81,105 @@
 <p align="center">
   
   <h3 align="center"> <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="30" height="30" style="margin-right: 10px;">Mis Estadísticas y Conectividad </h3>
-
-</p>
-
-<p align="center">
-  <b>💻 Technologies</b><br>
-  <img src="https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white" /> <img src="https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white" /> <img src="https://img.shields.io/badge/rust-%23000000.svg?style=for-the-badge&logo=rust&logoColor=white" /> <img src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" /> <img src="https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white" /> <img src="https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white" /> <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" /> <img src="https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white" /> <img src="https://img.shields.io/badge/GitHub-%23000000.svg?style=for-the-badge&logo=github&logoColor=white" />
-  <br><br>
-  <p align="center">
-  <b>🛠️ IDEs, Herramientas y OS</b><br>
-  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" /> <img src="https://img.shields.io/badge/Apache%20NetBeans-%2332CD32.svg?style=for-the-badge&logo=apache-netbeans&logoColor=white" /> <img src="https://img.shields.io/badge/IntelliJ%20IDEA-000000.svg?style=for-the-badge&logo=intellij-idea&logoColor=white" /> <img src="https://img.shields.io/badge/Zed%20IDE-24292E?style=for-the-badge&logo=zed&logoColor=fff" /> <img src="https://img.shields.io/badge/DBeaver-382923?style=for-the-badge&logo=dbeaver&logoColor=white" />  <img src="https://img.shields.io/badge/XAMPP-FB7A24?style=for-the-badge&logo=xampp&logoColor=white" /> <img src="https://img.shields.io/badge/Thunder%20Client-7300e6?style=for-the-badge&logo=thunder-client&logoColor=white" /> <img src="https://img.shields.io/badge/Linux_Mint-9DB93C?style=for-the-badge&logo=linux-mint&logoColor=white" /> <img src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" /> <img src="https://img.shields.io/badge/Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white" />
 </p>
 <br>
+
+<!-- ==================== LENGUAJES DE PROGRAMACIÓN ==================== -->
+<h3 align="center">💻 Lenguajes de Programación</h3>
+
+<p align="center">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" height="48" alt="Java"  />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" height="48" alt="C++" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" height="48" alt="Python" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/rust/rust-original.svg" height="48" alt="Rust" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" height="48" alt="JavaScript" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" height="48" alt="HTML5" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" height="48" alt="CSS3" />
+</p>
+
+<br>
+
+<!-- ==================== BASES DE DATOS ==================== -->
+<h3 align="center">🗄️ Bases de Datos y Gestores</h3>
+
+<p align="center">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original-wordmark.svg" height="58" alt="MySQL" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mariadb/mariadb-original-wordmark.svg" height="48" alt="MariaDB" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original-wordmark.svg" height="48" alt="PostgreSQL" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/oracle/oracle-original.svg" height="48" alt="Oracle Database" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/supabase/supabase-original.svg" height="48" alt="Supabase" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dbeaver/dbeaver-original.svg" height="48" alt="DBeaver" />
+  <img src="https://cdn.simpleicons.org/xampp/F37623" height="48" alt="XAMPP" />
+  <img src="https://github.com/pgadmin-org/pgadmin4/raw/refs/heads/master/runtime/assets/welcome_logo.svg" height="48" alt="pgAdmin" />
+</p>
+
+<br>
+
+<!-- ==================== NOSQL ==================== -->
+<h3 align="center">🍃 Bases de Datos NoSQL</h3>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/couchdb.png" height="48" alt="CouchDB" />
+</p>
+
+<br>
+
+<!-- ==================== IDEs ==================== -->
+<h3 align="center">🛠️ Entornos de Desarrollo (IDEs)</h3>
+
+<p align="center">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/netbeans/netbeans-original.svg" height="48" alt="Apache NetBeans" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" height="48" alt="Visual Studio Code" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/zed/zed-original.svg" height="48" alt="Zed" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/intellij/intellij-original.svg" height="48" alt="IntelliJ IDEA" />
+</p>
+
+<br>
+
+<!-- ==================== TECNOLOGÍAS Y HERRAMIENTAS ==================== -->
+<h3 align="center">⚙️ Tecnologías y Herramientas</h3>
+
+<p align="center">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" height="48" alt="Git" />
+  <img src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/maven.png" height="48" alt="Maven" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" height="48" alt="GitHub" />
+  <img src="https://raw.githubusercontent.com/moby/moby/master/cmd/dockerd/winresources/docker.ico" height="48" alt="Docker" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/primeng/primeng-plain.svg" height="48" alt="PrimeNG" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nginx/nginx-original.svg" height="48" alt="Nginx" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original-wordmark.svg" height="48" alt="Node.js" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/npm/npm-original-wordmark.svg" height="48" alt="npm" />
+  <img src="https://browsersync.io/brand-assets/logo-red.svg" height="48" alt="Browsersync" />
+  <img src="https://raw.githubusercontent.com/OpenLiberty/logos/main/logomark/png/OL_logomark_80_on_white.png" height="48" alt="Open Liberty" />
+</p>
+
+<!-- ==================== CONSTRUCCIÓN Y PRUEBAS ==================== -->
+<h4 align="center">🧪 Construcción y Pruebas Unitarias e Integración</h4>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/junit.png" height="48" alt="JUnit" />
+  <img src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/mocikto.png" height="48" alt="Mockito" />
+  <img src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/mocha.png" height="48" alt="Mocha" />
+  <img src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/chai.png" height="48" alt="Chai" />
+  <img src="https://sinonjs.org/assets/logo.CZCQHqhn.png" height="48" alt="Sinon" />
+</p>
+
+<!-- ==================== SISTEMAS OPERATIVOS ==================== -->
+<h3 align="center">🐧 Sistemas Operativos</h3>
+
+<p align="center">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/ubuntu/ubuntu-original.svg" height="48" alt="Ubuntu" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" height="48" alt="Linux" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linuxmint/linuxmint-original.svg" height="48" alt="Linux Mint" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/debian/debian-original.svg" height="48" alt="Debian" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/windows8/windows8-original.svg" height="48" alt="Windows" />
+</p>
+
+<br>
+
+<!-- ==================== ESTADÍSTICAS DE GITHUB ==================== -->
+
+---
+
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=31&pause=1000&color=9B59F7&center=true&vCenter=true&width=1000&height=34&lines=Mis+Estadisticas+De+GitHub;Commits+%7C+Lenguajes+Mas+Usados+%7C+Contribucion+Grafica" />
 </p>
@@ -100,6 +188,8 @@
   <img src="https://github-readme-stats-jade-two-39.vercel.app/api?username=fc24002-student&theme=midnight-purple&hide_border=false&include_all_commits=true&count_private=true&rank_icon=github" style="height: 195px; margin: 5px;" />
   <img src="https://streak-stats.demolab.com/?user=fc24002-student&theme=midnight-purple&hide_border=false" style="height: 195px; margin: 5px;" />
 </div>
+
+<br>
 
 <!-- FILA INFERIOR: La tarjeta de lenguajes centrada abajo (CON REPOSITORIOS PRIVADOS INCLUIDOS) -->
 <div align="center" style="margin-top: 10px;">
